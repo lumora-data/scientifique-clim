@@ -1,0 +1,8 @@
+{
+  "name": "SCIENTIFIQUE FROID",
+  "description": "Spécialiste de la climatisation automobile toutes marques à Yaoundé. Diagnostic, recharge gaz, entretien et réparation professionnelle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
